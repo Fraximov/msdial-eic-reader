@@ -1,0 +1,8 @@
+[package]
+name = "msdial-eic-reader-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Unofficial Rust CLI for MS-DIAL aligned EIC archives"
+license = "MIT"
+
+[dependencies]

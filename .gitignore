@@ -1,0 +1,24 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Rust
+target/
+
+# Local data
+*.aef
+*.mzML
+*.raw
+*.RAW
+*.ibd
+*.ibf
